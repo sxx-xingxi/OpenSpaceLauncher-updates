@@ -1,18 +1,18 @@
 {
-    "schema":  1,
-    "latest":  "0.6.1",
-    "published":  "2026-12-14",
-    "notes":  "更新测试包，仅用于验证检查更新、下载、退出安装和重启流程，不是正式 0.6.1。",
-    "full":  {
-                 "url":  "https://gitee.com/suxingxi/OpenSpaceLauncher-updates/raw/main/OSL-0.6.1-test-update.zip",
-                 "size":  5244988,
-                 "sha256":  "6f2ed8e1d40bafb8992f15da5ad632d5d38267c5458ddf56230b5b711db9704a"
-             },
-    "patch":  {
-                  "url":  "https://gitee.com/suxingxi/OpenSpaceLauncher-updates/raw/main/OSL-0.6.1-test-update.zip",
-                  "size":  5244988,
-                  "sha256":  "6f2ed8e1d40bafb8992f15da5ad632d5d38267c5458ddf56230b5b711db9704a",
-                  "base":  "0.6.0",
-                  "electron":  "44.7.0"
-              }
+  "schema": 1,
+  "latest": "0.6.1",
+  "published": "2026-12-14",
+  "notes": "0.6.1 正式版\n- 关于页可手动检查更新，启动后也会自动检查一次；只有发现新版本才弹窗。\n- 自动下载并校验更新包，退出后由无控制台窗口的更新器替换程序，失败自动回滚，存档和日志不动。\n- 更新完成后第一次启动显示本次更新日志。\n- 同一基础版本优先下载小更新包；跨版本、Electron 运行时变化或没有匹配的小更新包时，自动改用完整包。",
+  "full": {
+    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.1/OSL-0.6.1.zip",
+    "size": 247594886,
+    "sha256": "52756D504AAD3BE8C104FF2C209B8B6DB1C0F82A46D6582FA0989BBFC35E5099"
+  },
+  "patch": {
+    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.1/OSL-0.6.1-update.zip",
+    "size": 89381679,
+    "sha256": "D5490D1D696CCCE607CF6AACE4B42EEB1BA795388043282BBBBFD2870EB31A8F",
+    "base": "0.6.0",
+    "electron": "44.7.0"
+  }
 }
