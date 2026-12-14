@@ -1,0 +1,18 @@
+{
+    "schema":  1,
+    "latest":  "0.6.1",
+    "published":  "2026-12-14",
+    "notes":  "更新测试包，仅用于验证检查更新、下载、退出安装和重启流程，不是正式 0.6.1。",
+    "full":  {
+                 "url":  "https://gitee.com/suxingxi/OpenSpaceLauncher-updates/raw/main/OSL-0.6.1-test-update.zip",
+                 "size":  5244988,
+                 "sha256":  "6f2ed8e1d40bafb8992f15da5ad632d5d38267c5458ddf56230b5b711db9704a"
+             },
+    "patch":  {
+                  "url":  "https://gitee.com/suxingxi/OpenSpaceLauncher-updates/raw/main/OSL-0.6.1-test-update.zip",
+                  "size":  5244988,
+                  "sha256":  "6f2ed8e1d40bafb8992f15da5ad632d5d38267c5458ddf56230b5b711db9704a",
+                  "base":  "0.6.0",
+                  "electron":  "44.7.0"
+              }
+}
