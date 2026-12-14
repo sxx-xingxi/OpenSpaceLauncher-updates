@@ -1,18 +1,28 @@
 {
   "schema": 1,
-  "latest": "0.6.1",
+  "latest": "0.6.2",
   "published": "2026-12-14",
-  "notes": "0.6.1 正式版\n- 关于页可手动检查更新，启动后也会自动检查一次；只有发现新版本才弹窗。\n- 自动下载并校验更新包，退出后由无控制台窗口的更新器替换程序，失败自动回滚，存档和日志不动。\n- 更新完成后第一次启动显示本次更新日志。\n- 同一基础版本优先下载小更新包；跨版本、Electron 运行时变化或没有匹配的小更新包时，自动改用完整包。",
+  "notes": "0.6.2 正式版\n- 检查更新改用 GitHub 仓库 + 国内镜像：清单和更新包都支持多个地址，某个源连不上或校验失败会自动换下一个。\n- 下载更新包时，进度提示会显示当前尝试的源。\n- 0.6.1 内置的是旧 Gitee 更新源；Gitee 停用后，0.6.1 需要手动换到 0.6.2，从 0.6.2 起恢复自动检查更新。",
   "full": {
-    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.1/OSL-0.6.1.zip",
-    "size": 247594886,
-    "sha256": "52756D504AAD3BE8C104FF2C209B8B6DB1C0F82A46D6582FA0989BBFC35E5099"
+    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip",
+    "urls": [
+      "https://gh-proxy.com/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip",
+      "https://ghfast.top/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip",
+      "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip"
+    ],
+    "size": 247593846,
+    "sha256": "36791BF371E7792ED3243DE910AA3D71C090B7A685E4973911AF0A4C7F9DBD3C"
   },
   "patch": {
-    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.1/OSL-0.6.1-update.zip",
-    "size": 89381679,
-    "sha256": "D5490D1D696CCCE607CF6AACE4B42EEB1BA795388043282BBBBFD2870EB31A8F",
-    "base": "0.6.0",
+    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip",
+    "urls": [
+      "https://gh-proxy.com/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip",
+      "https://ghfast.top/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip",
+      "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip"
+    ],
+    "size": 89380642,
+    "sha256": "2713DC2A6D60A2192FE629F8F9DC7B08470D2D97713BE8EA1E8F928E8A6EC476",
+    "base": "0.6.1",
     "electron": "44.7.0"
   }
 }
