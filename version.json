@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "latest": "0.6.2",
-  "published": "2026-12-14",
-  "notes": "0.6.2 正式版\n- 检查更新改用 GitHub 仓库 + 国内镜像：清单和更新包都支持多个地址，某个源连不上或校验失败会自动换下一个。\n- 下载更新包时，进度提示会显示当前尝试的源。\n- 0.6.1 内置的是旧 Gitee 更新源；Gitee 停用后，0.6.1 需要手动换到 0.6.2，从 0.6.2 起恢复自动检查更新。",
+  "latest": "0.6.3",
+  "published": "2026-12-15",
+  "notes": "0.6.3 正式版\n- 自动存档快照：默认开启，每 30 分钟检查一次，有变化才保存，最多保留最近 10 份；停止游戏或服务端时补一份。\n- 修复填写自定义 uid 新建账号会报错的问题。\n- 联机连通性测试改为真实请求并校验响应。\n- 建号前检查服务端状态并给出可读提示；使用手册和关于页同步更新。",
   "full": {
-    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip",
+    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3.zip",
     "urls": [
-      "https://gh-proxy.com/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip",
-      "https://ghfast.top/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip",
-      "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2.zip"
+      "https://gh-proxy.com/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3.zip",
+      "https://ghfast.top/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3.zip",
+      "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3.zip"
     ],
-    "size": 247593846,
-    "sha256": "36791BF371E7792ED3243DE910AA3D71C090B7A685E4973911AF0A4C7F9DBD3C"
+    "size": 247599903,
+    "sha256": "E09337FE39E2D939B2FC30BBF8D8F2F2962721DCDE9F18A6BD7355E0418CA5F6"
   },
   "patch": {
-    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip",
+    "url": "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3-update.zip",
     "urls": [
-      "https://gh-proxy.com/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip",
-      "https://ghfast.top/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip",
-      "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.2/OSL-0.6.2-update.zip"
+      "https://gh-proxy.com/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3-update.zip",
+      "https://ghfast.top/https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3-update.zip",
+      "https://github.com/sxx-xingxi/OpenSpaceLauncher-updates/releases/download/v0.6.3/OSL-0.6.3-update.zip"
     ],
-    "size": 89380642,
-    "sha256": "2713DC2A6D60A2192FE629F8F9DC7B08470D2D97713BE8EA1E8F928E8A6EC476",
-    "base": "0.6.1",
+    "size": 89386698,
+    "sha256": "7DCBF2EBAD70C012771BAD3CCA62ABEB607943C7E2032E4CBF4895DADE551131",
+    "base": "0.6.2",
     "electron": "44.7.0"
   }
 }
